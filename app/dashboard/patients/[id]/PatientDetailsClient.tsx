@@ -33,71 +33,71 @@ interface PatientDetailsClientProps {
   patient: Patient
 }
 
-// ─── Option lists ─────────────────────────────────────────────────────────────
+// Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ Option lists Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
 
 const STATUT_DOSSIER_OPTIONS = [
   "Dossier complet",
   "Fichiers manquants",
   "Refus de l'assurance",
   "Accord de l'assurance",
-  "Transmis à l'assurance",
-  "Dossier en préparation",
-  "Dossier déposé",
+  "Transmis ÃƒÂ  l'assurance",
+  "Dossier en prÃƒÂ©paration",
+  "Dossier dÃƒÂ©posÃƒÂ©",
   "Statut inconnu",
 ]
 
 const TYPE_CAS_OPTIONS = [
-  "Non défini",
+  "Non dÃƒÂ©fini",
   "Chirurgie",
-  "Traitement médical",
-  "Terminé / ATL réalisé",
-  "ATL à faire",
+  "Traitement mÃƒÂ©dical",
+  "TerminÃƒÂ© / ATL rÃƒÂ©alisÃƒÂ©",
+  "ATL ÃƒÂ  faire",
   "Urgence",
   "Consultation",
   "Suivi post-op",
 ]
 
 const CONTACT_STATUS_OPTIONS = [
-  "Contacté",
-  "À appeler",
+  "ContactÃƒÂ©",
+  "Ãƒâ‚¬ appeler",
   "N'est pas joignable",
   "Rendez-vous pris",
   "En attente de retour",
 ]
 
-// ─── Color maps ───────────────────────────────────────────────────────────────
+// Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ Color maps Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
 
 const statusColors: Record<string, string> = {
   "Dossier complet": "bg-emerald-600 text-white",
   "Fichiers manquants": "bg-amber-500 text-white",
   "Refus de l'assurance": "bg-rose-700 text-white",
   "Accord de l'assurance": "bg-green-700 text-white",
-  "Transmis à l'assurance": "bg-blue-700 text-white",
-  "Dossier en préparation": "bg-purple-700 text-white",
-  "Dossier déposé": "bg-teal-700 text-white",
+  "Transmis ÃƒÂ  l'assurance": "bg-blue-700 text-white",
+  "Dossier en prÃƒÂ©paration": "bg-purple-700 text-white",
+  "Dossier dÃƒÂ©posÃƒÂ©": "bg-teal-700 text-white",
   "Statut inconnu": "bg-gray-500 text-white",
 }
 
 const typeCasColors: Record<string, string> = {
-  "Non défini": "bg-slate-500 text-white",
+  "Non dÃƒÂ©fini": "bg-slate-500 text-white",
   "Chirurgie": "bg-indigo-700 text-white",
-  "Traitement médical": "bg-cyan-700 text-white",
-  "Terminé / ATL réalisé": "bg-emerald-700 text-white",
-  "ATL à faire": "bg-red-700 text-white",
+  "Traitement mÃƒÂ©dical": "bg-cyan-700 text-white",
+  "TerminÃƒÂ© / ATL rÃƒÂ©alisÃƒÂ©": "bg-emerald-700 text-white",
+  "ATL ÃƒÂ  faire": "bg-red-700 text-white",
   "Urgence": "bg-rose-700 text-white",
   "Consultation": "bg-blue-700 text-white",
   "Suivi post-op": "bg-teal-700 text-white",
 }
 
 const contactColors: Record<string, string> = {
-  "Contacté": "bg-green-700 text-white",
-  "À appeler": "bg-yellow-500 text-white",
+  "ContactÃƒÂ©": "bg-green-700 text-white",
+  "Ãƒâ‚¬ appeler": "bg-yellow-500 text-white",
   "N'est pas joignable": "bg-red-700 text-white",
   "Rendez-vous pris": "bg-purple-700 text-white",
   "En attente de retour": "bg-orange-600 text-white",
 }
 
-// ─── Inline editable text field ───────────────────────────────────────────────
+// Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ Inline editable text field Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
 
 interface InlineFieldProps {
   value: string | null | undefined
@@ -108,7 +108,7 @@ interface InlineFieldProps {
   className?: string
 }
 
-function InlineField({ value, onChange, multiline, placeholder = "—", type = "text", className = "" }: InlineFieldProps) {
+function InlineField({ value, onChange, multiline, placeholder = "Ã¢â‚¬â€", type = "text", className = "" }: InlineFieldProps) {
   const [editing, setEditing] = useState(false)
   const [local, setLocal] = useState(value ?? "")
   const ref = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
@@ -173,7 +173,7 @@ function InlineField({ value, onChange, multiline, placeholder = "—", type = "
   )
 }
 
-// ─── Colored select (instant save, always visible) ───────────────────────────
+// Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ Colored select (instant save, always visible) Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
 
 interface ColorSelectProps {
   value: string
@@ -199,7 +199,7 @@ function ColorSelect({ value, options, colors, onChange, disabled }: ColorSelect
   )
 }
 
-// ─── InfoRow ──────────────────────────────────────────────────────────────────
+// Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ InfoRow Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
 
 function InfoRow({ label, icon, children }: { label: string; icon?: React.ReactNode; children: React.ReactNode }) {
   return (
@@ -215,7 +215,7 @@ function InfoRow({ label, icon, children }: { label: string; icon?: React.ReactN
   )
 }
 
-// ─── Main component ───────────────────────────────────────────────────────────
+// Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ Main component Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
 
 export default function PatientDetailsClient({ patient: initialPatient }: PatientDetailsClientProps) {
   const router = useRouter()
@@ -266,19 +266,19 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
 
   const handleDiscard = () => setDirty({})
 
-  // ── Keyboard shortcuts ────────────────────────────────────────────────────
+  // Ã¢â€â‚¬Ã¢â€â‚¬ Keyboard shortcuts Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const mod = e.ctrlKey || e.metaKey
       if (!mod) return
       const tag = (e.target as HTMLElement).tagName
       const isInField = tag === "INPUT" || tag === "TEXTAREA"
-      // Ctrl+Enter outside a field → save
+      // Ctrl+Enter outside a field Ã¢â€ â€™ save
       if (e.key === "Enter" && isDirty && !saving && !isInField) {
         e.preventDefault()
         handleSave()
       }
-      // Ctrl+Z outside a field → discard
+      // Ctrl+Z outside a field Ã¢â€ â€™ discard
       if (e.key === "z" && isDirty && !isInField) {
         e.preventDefault()
         handleDiscard()
@@ -315,10 +315,10 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
   }
 
   const formatDate = (d: string | null) =>
-    d ? new Date(d).toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric" }) : "—"
+    d ? new Date(d).toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric" }) : "Ã¢â‚¬â€"
 
   const formatDateTime = (d: string | null) =>
-    d ? new Date(d).toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "—"
+    d ? new Date(d).toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "Ã¢â‚¬â€"
 
   const handlePrintPdf = () => {
     const doc = new jsPDF()
@@ -331,23 +331,23 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
     doc.text(`${live.nom} ${live.prenom}`, 14, 42)
     doc.setFontSize(10); doc.setFont("helvetica", "normal"); doc.setTextColor(100, 116, 139)
     doc.text(`ID: ${live.id}`, 14, 48)
-    doc.text(`Créé le: ${formatDateTime(live.created_at)}`, 14, 53)
+    doc.text(`CrÃƒÂ©ÃƒÂ© le: ${formatDateTime(live.created_at)}`, 14, 53)
 
     autoTable(doc, {
       startY: 62,
       head: [],
       body: [
-        ["Âge", live.age ? `${live.age} ans` : "—"],
-        ["Téléphone", live.telephone || "—"],
+        ["Ãƒâ€šge", live.age ? `${live.age} ans` : "Ã¢â‚¬â€"],
+        ["TÃƒÂ©lÃƒÂ©phone", live.telephone || "Ã¢â‚¬â€"],
         ["Date d'intervention", formatDate(live.date)],
-        ["Médecin référant", live.referring_doctor || "—"],
-        ["Type de cas", live.type_de_cas || "—"],
+        ["MÃƒÂ©decin rÃƒÂ©fÃƒÂ©rant", live.referring_doctor || "Ã¢â‚¬â€"],
+        ["Type de cas", live.type_de_cas || "Ã¢â‚¬â€"],
         ["CTO", live.cto ? "Oui" : "Non"],
         ["Calcification coronaire", live.calcification_coronaire ? "Oui" : "Non"],
          ["TAVI", live.tavi ? "Oui" : "Non"],
-        ["Cas spécifique", live.cas_specifique || "—"],
-        ["Statut du dossier", live.statut_dossier || "—"],
-        ["Statut de contact", live.contact || "—"],
+        ["Cas spÃƒÂ©cifique", live.cas_specifique || "Ã¢â‚¬â€"],
+        ["Statut du dossier", live.statut_dossier || "Ã¢â‚¬â€"],
+        ["Statut de contact", live.contact || "Ã¢â‚¬â€"],
       ],
       theme: "plain",
       styles: { fontSize: 10, cellPadding: 4, textColor: [51, 65, 85] },
@@ -373,16 +373,16 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
       y += lines.length * 5 + 12
     }
 
-    addSection("Pièces Manquantes", live.pieces_manquantes)
-    addSection("Notes Médicales", live.notes)
-    addSection("Résultat", live.resultat)
+    addSection("PiÃƒÂ¨ces Manquantes", live.pieces_manquantes)
+    addSection("Notes MÃƒÂ©dicales", live.notes)
+    addSection("RÃƒÂ©sultat", live.resultat)
 
     const pageCount = (doc as any).internal.getNumberOfPages()
     for (let i = 1; i <= pageCount; i++) {
       doc.setPage(i)
       doc.setFontSize(8); doc.setTextColor(148, 163, 184)
       doc.text(
-        `ClinicFlow — Imprimé le ${new Date().toLocaleDateString("fr-FR")} — Page ${i} sur ${pageCount}`,
+        `ClinicFlow Ã¢â‚¬â€ ImprimÃƒÂ© le ${new Date().toLocaleDateString("fr-FR")} Ã¢â‚¬â€ Page ${i} sur ${pageCount}`,
         doc.internal.pageSize.getWidth() / 2,
         doc.internal.pageSize.getHeight() - 10,
         { align: "center" }
@@ -395,7 +395,7 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
   return (
     <div className="min-h-dvh app-background">
 
-      {/* ── Sticky top action bar ── */}
+      {/* Ã¢â€â‚¬Ã¢â€â‚¬ Sticky top action bar Ã¢â€â‚¬Ã¢â€â‚¬ */}
       <div className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-3 py-2.5 sm:gap-3 sm:px-5 sm:py-3 lg:px-6">
           <button
@@ -406,11 +406,11 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
             <span className="hidden sm:inline">Retour</span>
           </button>
 
-          {/* Save / discard — only appears while there are unsaved changes */}
+          {/* Save / discard Ã¢â‚¬â€ only appears while there are unsaved changes */}
           <div className={`flex items-center gap-2 flex-wrap justify-center transition-all duration-300 ${isDirty ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
             <span className="flex items-center gap-1.5 text-xs text-slate-500">
               <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse shrink-0" />
-              <span className="hidden sm:inline">Modifications non enregistrées</span>
+              <span className="hidden sm:inline">Modifications non enregistrÃƒÂ©es</span>
             </span>
             <button
               onClick={handleDiscard}
@@ -424,11 +424,11 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
             <button
               onClick={handleSave}
               disabled={saving}
-              title="Enregistrer (Ctrl + Entrée)"
+              title="Enregistrer (Ctrl + EntrÃƒÂ©e)"
               className="flex items-center gap-1.5 px-3.5 py-1.5 bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-semibold rounded-lg shadow-sm transition disabled:opacity-60"
             >
               {saving ? <Loader2 size={12} className="animate-spin" /> : <Save size={12} />}
-              {saving ? "Enregistrement…" : "Enregistrer"}
+              {saving ? "EnregistrementÃ¢â‚¬Â¦" : "Enregistrer"}
             </button>
           </div>
 
@@ -445,10 +445,10 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
 
       <div className="mx-auto max-w-7xl px-3 pb-16 pt-4 sm:px-5 sm:pt-6 lg:px-6">
 
-        {/* ── Grid ── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬ Grid Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
-          {/* ── LEFT: 2/3 ── */}
+          {/* Ã¢â€â‚¬Ã¢â€â‚¬ LEFT: 2/3 Ã¢â€â‚¬Ã¢â€â‚¬ */}
           <div className="lg:col-span-2 space-y-6">
 
             {/* Header card */}
@@ -459,7 +459,7 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                     {initials || <User size={28} />}
                   </div>
                   <div className="flex-1 min-w-0">
-                    {/* Nom + Prénom inline editable in header */}
+                    {/* Nom + PrÃƒÂ©nom inline editable in header */}
                     <div className="flex flex-wrap items-baseline gap-2 sm:gap-3">
                       <input
                         defaultValue={live.nom ?? ""}
@@ -470,7 +470,7 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                       <input
                         defaultValue={live.prenom ?? ""}
                         onBlur={(e) => patch("prenom", e.target.value)}
-                        placeholder="Prénom"
+                        placeholder="PrÃƒÂ©nom"
                         className="min-w-0 max-w-full flex-1 border-b border-white/40 bg-transparent pb-0.5 text-lg font-bold text-white placeholder-white/70 transition-colors focus:border-white focus:outline-none sm:min-w-[110px] sm:max-w-[220px] sm:text-xl"
                       />
                     </div>
@@ -480,20 +480,20 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
               </div>
 
               <div className="grid grid-cols-1 gap-x-6 px-4 py-4 sm:grid-cols-2 sm:p-6">
-                <InfoRow label="Âge" icon={<User size={15} />}>
+                <InfoRow label="Ãƒâ€šge" icon={<User size={15} />}>
                   <InlineField
                     value={live.age?.toString() ?? ""}
                     onChange={(v) => patch("age", v ? parseInt(v) : null)}
                     type="number"
-                    placeholder="Non renseigné"
+                    placeholder="Non renseignÃƒÂ©"
                   />
                 </InfoRow>
-                <InfoRow label="Téléphone" icon={<Phone size={15} />}>
+                <InfoRow label="TÃƒÂ©lÃƒÂ©phone" icon={<Phone size={15} />}>
                   <InlineField
                     value={live.telephone}
                     onChange={(v) => patch("telephone", v)}
                     type="tel"
-                    placeholder="Non renseigné"
+                    placeholder="Non renseignÃƒÂ©"
                   />
                 </InfoRow>
                 <InfoRow label="Date d'intervention" icon={<Calendar size={15} />}>
@@ -501,23 +501,23 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                     value={live.date ?? ""}
                     onChange={(v) => patch("date", v)}
                     type="date"
-                    placeholder="—"
+                    placeholder="Ã¢â‚¬â€"
                   />
                 </InfoRow>
-                <InfoRow label="Médecin référant" icon={<Stethoscope size={15} />}>
+                <InfoRow label="MÃƒÂ©decin rÃƒÂ©fÃƒÂ©rant" icon={<Stethoscope size={15} />}>
                   <InlineField
                     value={live.referring_doctor}
                     onChange={(v) => patch("referring_doctor", v)}
-                    placeholder="Non renseigné"
+                    placeholder="Non renseignÃƒÂ©"
                   />
                 </InfoRow>
-                <InfoRow label="Créé le" icon={<Clock size={15} />}>
+                <InfoRow label="CrÃƒÂ©ÃƒÂ© le" icon={<Clock size={15} />}>
                   <span className="text-slate-600 text-sm font-medium">{formatDateTime(live.created_at)}</span>
                 </InfoRow>
               </div>
             </div>
 
-            {/* Classification & suivi — all badges grouped in one consistent card */}
+            {/* Classification & suivi Ã¢â‚¬â€ all badges grouped in one consistent card */}
             <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
               <div className="px-6 py-4 border-b border-slate-100 flex items-center gap-2">
                 <Tag size={17} className="text-indigo-600" />
@@ -525,9 +525,9 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
               </div>
               <div className="classification-grid">
                 {[
-                  { label: "Type de cas", field: "type_de_cas" as keyof Patient, options: TYPE_CAS_OPTIONS, colors: typeCasColors, fallback: "Non défini" },
+                  { label: "Type de cas", field: "type_de_cas" as keyof Patient, options: TYPE_CAS_OPTIONS, colors: typeCasColors, fallback: "Non dÃƒÂ©fini" },
                   { label: "Statut dossier", field: "statut_dossier" as keyof Patient, options: STATUT_DOSSIER_OPTIONS, colors: statusColors, fallback: "Statut inconnu" },
-                  { label: "Statut contact", field: "contact" as keyof Patient, options: CONTACT_STATUS_OPTIONS, colors: contactColors, fallback: "À appeler" },
+                  { label: "Statut contact", field: "contact" as keyof Patient, options: CONTACT_STATUS_OPTIONS, colors: contactColors, fallback: "Ãƒâ‚¬ appeler" },
                 ].map(({ label, field, options, colors, fallback }) => (
                   <div key={field} className="bg-slate-50 rounded-xl border border-slate-100 p-3.5 flex flex-col">
                     <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">{label}</p>
@@ -549,7 +549,7 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                       live.cto ? "bg-rose-700 text-white" : "bg-slate-200 text-slate-600 hover:bg-slate-300"
                     }`}
                   >
-                    <span>{live.cto ? "Lésion CTO" : "Pas de CTO"}</span>
+                    <span>{live.cto ? "LÃƒÂ©sion CTO" : "Pas de CTO"}</span>
                     <span className={`w-8 h-4 rounded-full relative shrink-0 transition-colors ${live.cto ? "bg-white/30" : "bg-white"}`}>
                       <span
                         className={`absolute top-0.5 left-0.5 w-3 h-3 rounded-full transition-transform ${
@@ -588,7 +588,26 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                       live.tavi ? "bg-sky-600 text-white" : "bg-slate-200 text-slate-600 hover:bg-slate-300"
                     }`}
                   >
-                    <span>{live.tavi ? "TAVI r�alis�" : "Pas de TAVI"}</span>
+                    <span>{live.tavi ? "TAVI réalisé" : "Pas de TAVI"}</span>
+                    <span className={`w-8 h-4 rounded-full relative shrink-0 transition-colors ${live.tavi ? "bg-white/30" : "bg-white"}`}>
+                      <span
+                        className={`absolute top-0.5 left-0.5 w-3 h-3 rounded-full transition-transform ${
+                          live.tavi ? "translate-x-4 bg-white" : "bg-slate-400"
+                        }`}
+                      />
+                    </span>
+                  </button>
+                </div>
+                <div className="bg-slate-50 rounded-xl border border-slate-100 p-3.5 flex flex-col">
+                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">TAVI</p>
+                  <button
+                    type="button"
+                    onClick={() => handleInstantField("tavi", !live.tavi)}
+                    className={`w-full h-10 flex items-center justify-between gap-2 px-3 rounded-lg text-sm font-semibold shadow-sm transition-colors ${
+                      live.tavi ? "bg-sky-600 text-white" : "bg-slate-200 text-slate-600 hover:bg-slate-300"
+                    }`}
+                  >
+                    <span>{live.tavi ? "TAVI rÃƒÂ©alisÃƒÂ©" : "Pas de TAVI"}</span>
                     <span className={`w-8 h-4 rounded-full relative shrink-0 transition-colors ${live.tavi ? "bg-white/30" : "bg-white"}`}>
                       <span
                         className={`absolute top-0.5 left-0.5 w-3 h-3 rounded-full transition-transform ${
@@ -600,7 +619,7 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                 </div>
 
                 <div className="bg-slate-50 rounded-xl border border-slate-100 p-3.5 sm:col-span-2 lg:col-span-3">
-                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Cas spécifique</p>
+                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Cas spÃƒÂ©cifique</p>
                   <InlineField
                     value={live.cas_specifique || ""}
                     onChange={(value) => patch("cas_specifique", value || null)}
@@ -612,9 +631,9 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
 
             {/* Text sections */}
             {[
-              { title: "Pièces manquantes", icon: <FileText size={17} className="text-amber-500" />, field: "pieces_manquantes" as keyof Patient, placeholder: "Aucune pièce manquante signalée" },
-              { title: "Notes médicales", icon: <FileText size={17} className="text-cyan-600" />, field: "notes" as keyof Patient, placeholder: "Aucune note" },
-              { title: "Résultat", icon: <CheckCircle size={17} className="text-emerald-600" />, field: "resultat" as keyof Patient, placeholder: "Aucun résultat enregistré" },
+              { title: "PiÃƒÂ¨ces manquantes", icon: <FileText size={17} className="text-amber-500" />, field: "pieces_manquantes" as keyof Patient, placeholder: "Aucune piÃƒÂ¨ce manquante signalÃƒÂ©e" },
+              { title: "Notes mÃƒÂ©dicales", icon: <FileText size={17} className="text-cyan-600" />, field: "notes" as keyof Patient, placeholder: "Aucune note" },
+              { title: "RÃƒÂ©sultat", icon: <CheckCircle size={17} className="text-emerald-600" />, field: "resultat" as keyof Patient, placeholder: "Aucun rÃƒÂ©sultat enregistrÃƒÂ©" },
             ].map(({ title, icon, field, placeholder }) => (
               <div key={field} className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
                 <div className="px-6 py-4 border-b border-slate-100 flex items-center gap-2">
@@ -633,20 +652,20 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
             ))}
           </div>
 
-          {/* ── RIGHT: 1/3 ── */}
+          {/* Ã¢â€â‚¬Ã¢â€â‚¬ RIGHT: 1/3 Ã¢â€â‚¬Ã¢â€â‚¬ */}
           <div className="space-y-6">
 
             {/* Video/doc */}
             <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
               <div className="px-6 py-4 border-b border-slate-100 flex items-center gap-2">
                 <Video size={17} className="text-purple-600" />
-                <h2 className="font-semibold text-slate-800">Vidéo / Document</h2>
+                <h2 className="font-semibold text-slate-800">VidÃƒÂ©o / Document</h2>
               </div>
               <div className="space-y-3 p-4 sm:p-5">
                 <InlineField
                   value={live.video_url}
                   onChange={(v) => patch("video_url", v)}
-                  placeholder="Coller un lien URL…"
+                  placeholder="Coller un lien URLÃ¢â‚¬Â¦"
                 />
                 {live.video_url && (
                   <a
@@ -680,7 +699,7 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                 {live.telephone && (
                   <button
                     onClick={() => { 
-                      const msg = encodeURIComponent(`Bonjour ${live.prenom} ${live.nom}, concernant votre dossier médical - Clinique Les Babors. Veuillez nous contacter pour finaliser votre dossier.`)
+                      const msg = encodeURIComponent(`Bonjour ${live.prenom} ${live.nom}, concernant votre dossier mÃƒÂ©dical - Clinique Les Babors. Veuillez nous contacter pour finaliser votre dossier.`)
                       window.open(`https://wa.me/${live.telephone!.replace(/\s+/g, '').replace(/^\+/, '')}?text=${msg}`, '_blank')
                     }}
                     className="w-full flex items-center gap-3 px-4 py-3 bg-slate-50 rounded-xl text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 transition-all duration-150 text-sm font-medium"
@@ -712,7 +731,7 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
               </div>
             </div>
 
-            {/* Doctor card — intentionally dark in both themes, so it uses
+            {/* Doctor card Ã¢â‚¬â€ intentionally dark in both themes, so it uses
                 fixed colors instead of theme-mapped slate tokens (which flip
                 to near-white in dark mode). */}
             <div className="rounded-2xl bg-gradient-to-br from-[#1f2937] to-[#374151] p-5 text-white shadow-sm">
@@ -720,11 +739,11 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
                 <Stethoscope size={20} className="opacity-80" />
               </div>
               <h3 className="text-lg font-semibold leading-tight">Dr. Abdelhamid Mayou</h3>
-              <p className="mt-1 text-sm text-white/70">Médecin traitant</p>
+              <p className="mt-1 text-sm text-white/70">MÃƒÂ©decin traitant</p>
               <div className="mt-4 border-t border-white/15 pt-4">
                 <p className="flex items-center gap-1.5 text-xs text-white/60">
                   <Clock size={11} />
-                  Créé le
+                  CrÃƒÂ©ÃƒÂ© le
                 </p>
                 <p className="mt-0.5 text-sm text-white/90">{formatDateTime(live.created_at)}</p>
               </div>
@@ -733,11 +752,11 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
         </div>
       </div>
 
-      {/* ── Confirm delete dialog ── */}
+      {/* Ã¢â€â‚¬Ã¢â€â‚¬ Confirm delete dialog Ã¢â€â‚¬Ã¢â€â‚¬ */}
       <ConfirmDialog
         open={confirmOpen}
         title="Supprimer ce patient ?"
-        message="Cette action est irréversible. Le dossier et toutes ses données seront définitivement supprimés."
+        message="Cette action est irrÃƒÂ©versible. Le dossier et toutes ses donnÃƒÂ©es seront dÃƒÂ©finitivement supprimÃƒÂ©s."
         confirmLabel="Supprimer"
         danger
         loading={deleting}
@@ -745,20 +764,20 @@ export default function PatientDetailsClient({ patient: initialPatient }: Patien
         onCancel={() => !deleting && setConfirmOpen(false)}
       />
 
-      {/* ── Copy ID toast ── */}
+      {/* Ã¢â€â‚¬Ã¢â€â‚¬ Copy ID toast Ã¢â€â‚¬Ã¢â€â‚¬ */}
       <div
         className={`fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] right-3 z-50 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-2xl bg-slate-800 px-4 py-3 text-white shadow-xl transition-all duration-500 sm:bottom-[5.5rem] sm:right-6 sm:max-w-sm sm:px-5
           ${copySuccess ? "opacity-100 translate-y-0" : "pointer-events-none translate-y-4 opacity-0"}`}
       >
         <CheckCircle size={18} />
-        <span className="text-sm font-semibold">ID patient copié</span>
+        <span className="text-sm font-semibold">ID patient copiÃƒÂ©</span>
       </div>
       <div
         className={`fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-3 z-50 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-2xl bg-emerald-600 px-4 py-3 text-white shadow-xl transition-all duration-500 sm:bottom-6 sm:right-6 sm:max-w-sm sm:px-5
           ${saveSuccess ? "opacity-100 translate-y-0" : "pointer-events-none translate-y-4 opacity-0"}`}
       >
         <CheckCircle size={18} />
-        <span className="text-sm font-semibold">Dossier enregistré avec succès</span>
+        <span className="text-sm font-semibold">Dossier enregistrÃƒÂ© avec succÃƒÂ¨s</span>
       </div>
     </div>
   )
