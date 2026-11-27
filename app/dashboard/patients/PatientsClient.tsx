@@ -111,6 +111,7 @@ const EMPTY_FORM: Partial<Patient> = {
   type_de_cas: "Non défini",
   cto: false,
   calcification_coronaire: false,
+  tavi: false,
   cas_specifique: "",
   contact: "À appeler",
   statut_dossier: "Dossier en préparation",
@@ -137,6 +138,7 @@ export default function PatientsClient({
   const [typeCasFilter, setTypeCasFilter] = useState<string>("")
   const [ctoFilter, setCtoFilter] = useState<string>("")
   const [calcificationFilter, setCalcificationFilter] = useState<string>("")
+  const [taviFilter, setTaviFilter] = useState<string>("")
   const [contactFilter, setContactFilter] = useState<string>("")
   const [sortField, setSortField] = useState<SortField>("created_at")
   const [sortOrder, setSortOrder] = useState<SortOrder>("desc")
@@ -216,6 +218,7 @@ export default function PatientsClient({
     if (contactFilter) filtered = filtered.filter((p) => p.contact === contactFilter)
     if (ctoFilter) filtered = filtered.filter((p) => p.cto === (ctoFilter === "Oui"))
     if (calcificationFilter) filtered = filtered.filter((p) => p.calcification_coronaire === (calcificationFilter === "Oui"))
+    if (taviFilter) filtered = filtered.filter((p) => p.tavi === (taviFilter === "Oui"))
 
     filtered.sort((a, b) => {
       if (sortField === "date" || sortField === "created_at") {
@@ -242,7 +245,7 @@ export default function PatientsClient({
       // Only reset to page 1 if current page is now out of bounds
       return prevPage > newTotalPages ? 1 : prevPage
     })
-  }, [searchTerm, patientSearchTerm, specificCaseSearchTerm, searchMode, statusFilter, typeCasFilter, contactFilter, ctoFilter, calcificationFilter, sortField, sortOrder, patients])
+  }, [searchTerm, patientSearchTerm, specificCaseSearchTerm, searchMode, statusFilter, typeCasFilter, contactFilter, ctoFilter, calcificationFilter, taviFilter, sortField, sortOrder, patients])
 
   const totalPages = Math.ceil(filteredPatients.length / itemsPerPage)
   const paginatedPatients = filteredPatients.slice(
@@ -338,6 +341,7 @@ export default function PatientsClient({
         type_de_cas:      submittedData.type_de_cas      || "Non défini",
         cto:              submittedData.cto === true,
         calcification_coronaire: submittedData.calcification_coronaire === true,
+        tavi: submittedData.tavi === true,
         cas_specifique:   submittedData.cas_specifique   || null,
         contact:          submittedData.contact          || "À appeler",
         statut_dossier:   submittedData.statut_dossier   || "Dossier en préparation",
@@ -399,6 +403,7 @@ export default function PatientsClient({
       type_de_cas:      submittedData.type_de_cas      ?? null,
       cto:              submittedData.cto === true,
       calcification_coronaire: submittedData.calcification_coronaire === true,
+        tavi: submittedData.tavi === true,
       cas_specifique:   submittedData.cas_specifique   || null,
       contact:          submittedData.contact          ?? null,
       statut_dossier:   submittedData.statut_dossier   ?? null,
@@ -568,12 +573,12 @@ export default function PatientsClient({
             >
               <Filter size={16} />
               Filtres
-              {(statusFilter || typeCasFilter || contactFilter || ctoFilter || calcificationFilter) && (
+              {(statusFilter || typeCasFilter || contactFilter || ctoFilter || calcificationFilter || taviFilter) && (
                 <span className="w-2 h-2 bg-cyan-600 rounded-full"></span>
               )}
             </button>
             <button
-              onClick={() => { setStatusFilter(""); setTypeCasFilter(""); setContactFilter(""); setCtoFilter(""); setCalcificationFilter(""); setSearchTerm(""); setPatientSearchTerm(""); setSpecificCaseSearchTerm("") }}
+              onClick={() => { setStatusFilter(""); setTypeCasFilter(""); setContactFilter(""); setCtoFilter(""); setCalcificationFilter(""); setTaviFilter(""); setSearchTerm(""); setPatientSearchTerm(""); setSpecificCaseSearchTerm("") }}
               className="flex items-center gap-2 px-4 py-2.5 bg-slate-100 rounded-xl text-slate-600 hover:bg-slate-200 transition"
             >
               <RefreshCw size={16} />
@@ -625,6 +630,15 @@ export default function PatientsClient({
                   value={calcificationFilter}
                   options={[{ value: "", label: "Tous" }, { value: "Oui", label: "Oui" }, { value: "Non", label: "Non" }]}
                   onChange={setCalcificationFilter}
+                  size="md"
+                />
+              </div>
+              <div>
+                <label className="text-xs font-semibold text-slate-600 mb-1 block">TAVI</label>
+                <Select
+                  value={taviFilter}
+                  options={[{ value: "", label: "Tous" }, { value: "Oui", label: "Oui" }, { value: "Non", label: "Non" }]}
+                  onChange={setTaviFilter}
                   size="md"
                 />
               </div>
@@ -708,6 +722,7 @@ export default function PatientsClient({
                         <div className="flex flex-wrap gap-1 mt-1">
                           {patient.cto && <span className="px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 text-[10px] font-bold">CTO</span>}
                           {patient.calcification_coronaire && <span className="px-1.5 py-0.5 rounded bg-amber-100 text-amber-700 text-[10px] font-bold">CALCIFICATION</span>}
+{patient.tavi && <span className="px-1.5 py-0.5 rounded bg-sky-100 text-sky-700 text-[10px] font-bold">TAVI</span>}
                           {patient.cas_specifique && <span className="px-1.5 py-0.5 rounded bg-violet-100 text-violet-700 text-[10px] font-bold">{patient.cas_specifique}</span>}
                         </div>
                       </div>
@@ -1097,6 +1112,15 @@ function PatientModal({
                 className="h-4 w-4 accent-amber-600"
               />
               <span className="text-sm font-semibold text-amber-800">Calcification coronaire</span>
+            </label>
+            <label className="flex items-center gap-3 p-3 bg-sky-50 border border-sky-200 rounded-lg cursor-pointer">
+              <input
+                type="checkbox"
+                checked={formData.tavi === true}
+                onChange={(e) => setFormData({ ...formData, tavi: e.target.checked })}
+                className="h-4 w-4 accent-sky-600"
+              />
+              <span className="text-sm font-semibold text-sky-800">TAVI</span>
             </label>
             <div>
               <label className="text-sm font-semibold text-slate-700">Cas spécifique</label>

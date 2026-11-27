@@ -22,7 +22,8 @@ import {
   Menu,
   X,
   ClockAlert,
-  AlertTriangle
+  AlertTriangle,
+  Heart
 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -124,6 +125,14 @@ function DashboardLayoutInner({ children }: { children: React.ReactNode }) {
             label="Patients calcification"
             href="/dashboard/calcifications"
             active={pathname.startsWith('/dashboard/calcifications')}
+            isCollapsed={isCollapsed}
+            onNavigate={() => setIsMobileNavOpen(false)}
+          />
+          <NavItem
+            icon={<Heart size={20} />}
+            label="Patients TAVI"
+            href="/dashboard/tavi"
+            active={pathname.startsWith('/dashboard/tavi')}
             isCollapsed={isCollapsed}
             onNavigate={() => setIsMobileNavOpen(false)}
           />

@@ -153,6 +153,7 @@ body {
 :root[data-theme="dark"] .bg-indigo-700.text-white,
 :root[data-theme="dark"] .bg-cyan-700.text-white,
 :root[data-theme="dark"] .bg-red-700.text-white,
+:root[data-theme="dark"] .bg-sky-600.text-white,
 :root[data-theme="dark"] .bg-amber-500.text-white,
 :root[data-theme="dark"] .bg-gray-500.text-white,
 :root[data-theme="dark"] .bg-slate-500.text-white,
@@ -354,6 +355,11 @@ label.cursor-pointer {
   --color-red-900: #fee2e2;
   --color-sky-500: #38bdf8;
   --color-sky-600: #38bdf8;
+  --color-sky-50: #0c2a3e;
+  --color-sky-100: #075985;
+  --color-sky-200: #0369a1;
+  --color-sky-700: #7dd3fc;
+  --color-sky-800: #bae6fd;
 }
 
 :root[data-theme="dark"] body,

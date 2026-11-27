@@ -32,6 +32,7 @@ export type Patient = {
   type_de_cas: string | null;
   cto: boolean;
   calcification_coronaire: boolean;
+  tavi: boolean;
   cas_specifique: string | null;
   contact: string | null;
   statut_dossier: string | null;
